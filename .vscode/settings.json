@@ -1,0 +1,145 @@
+{
+	// Python仮想環境のインタープリターを明示
+	"python.defaultInterpreterPath": "/home/msi-ubuntu/millions/.venv/bin/python",
+	
+	// フォーマッタやLinterの推奨設定（新方式）
+	"editor.formatOnSave": true,
+	"editor.defaultFormatter": "ms-python.python",
+	"[python]": {
+		"editor.defaultFormatter": "ms-python.python",
+		"editor.formatOnSave": true,
+		"editor.rulers": [79]
+	},
+    "flake8.args": ["--config=pyproject.toml"],
+    "black-formatter.args": ["--config", "pyproject.toml"],
+    "autopep8.args": ["--config", "pyproject.toml"],
+	"[markdown]": {
+		"editor.tabSize": 2,
+		"editor.insertSpaces": true,
+        // "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+        "editor.formatOnSave": true
+	},
+    "files.associations": {
+      "*.json": "jsonc"
+    },
+	// MQL5 compilemql4 extension
+	"compilemql4.metaeditorDir": "/home/msi-ubuntu/millions/scripts/compile_mql_with_metaeditor.sh",
+	"compilemql4.compileAfterSave": true,
+	"compilemql4.logDir": "/home/msi-ubuntu/millions/mt5/compilemql4.log",
+	// Pylance軽量モード（バランス重視版）
+	"python.analysis.autoImportCompletions": true,
+	"python.analysis.typeCheckingMode": "basic",
+	"python.analysis.autoSearchPaths": false,
+	"python.analysis.diagnosticMode": "openFilesOnly",
+	"python.analysis.indexing": false, //true,
+	"python.analysis.packageIndexDepths": [
+		{"name": "", "depth": 1}
+	],
+	"python.analysis.userFileIndexingLimit": 200,
+	"python.analysis.extraPaths": ["./src"],
+	"python.analysis.stubPath": "",
+	"python.analysis.logLevel": "Error",
+	"python.analysis.exclude": [
+		"**/site-packages/**",
+		"**/.venv/**",
+		"**/node_modules/**",
+		"**/.git/**",
+		"**/.vscode/**",
+		"**/scripts/**",
+		"**/data/**",
+		"**/logs/**",
+        "**/__pycache__/**",
+		"**/*.pkl",
+		"**/*.parquet",
+		"**/*.csv",
+		"**/*.md",
+		"**/*.html", "**/.*",
+	],
+	"python.analysis.ignore": [
+		"**/site-packages/**",
+		"**/.venv/**",
+		"**/docs/**",
+		"**/records/**",
+		"**/node_modules/**",
+		"**/.git/**",
+		"**/data/**",
+		"**/logs/**",
+		"**/__pycache__/**",
+		"**/*.pkl",
+		"**/*.parquet",
+		"**/*.csv",
+		"**/*.md",
+		"**/*.html"
+	],
+	"python.analysis.inlayHints.variableTypes": false,
+	"python.analysis.inlayHints.functionReturnTypes": false,
+	"python.analysis.inlayHints.callArgumentNames": "off",
+	"python.analysis.completeFunctionParens": false,
+	"python.analysis.gotoDefinitionInStringLiteral": false,
+	"python.analysis.enablePytestSupport": false,
+	"python.analysis.include": [
+		"./src/**"
+	],
+	
+	// VSCode超軽量化（メモリ消費最小限）
+	"editor.semanticHighlighting.enabled": false,
+	"editor.wordBasedSuggestions": "off",
+	"editor.suggest.localityBonus": false,
+	"editor.suggest.showSnippets": false,
+	"editor.inlineSuggest.enabled": true, //false,
+	"workbench.settings.enableNaturalLanguageSearch": false,
+	"remote.WSL.fileWatcher.polling": true,
+	"remote.WSL.useShellEnvironment": true,
+	// Extension Host メモリ制限強化
+	"extensions.experimental.affinity": {
+		"ms-python.python": 1
+	},
+	
+	// Jupyter安定化（特別強化版）
+	"jupyter.askForKernelRestart": false,
+	"jupyter.interactiveWindow.textEditor.executeSelection": true,
+	"jupyter.allowUnauthorizedRemoteConnection": false,
+	
+	// Jupyter出力設定（スクロール要望）
+	"notebook.output.scrolling": true,
+	"notebook.output.textLineLimit": 15,
+	"notebook.output.wordWrap": true,
+	"notebook.lineNumbers": "on",
+	"notebook.cellToolbarLocation": {
+		"default": "right",
+		"jupyter-notebook": "right"
+	},
+	"files.watcherExclude": {
+		"**/data/**": true,
+		"**/docs/**": true,
+		"**/records/**": true,
+		"**/logs/**": true,
+    	"**/.venv/**": true,
+		"**/.git/**": true,
+		"**/*.bak": true,
+		"**/*.pkl": true,
+		"**/*.parquet": true,
+		"**/*.csv": true,
+		"**/node_modules/**": true,
+		"**/__pycache__/**": true,
+		"**/.pytest_cache/**": true,
+	},
+	"search.exclude": {
+		"**/data/**": true,
+		"**/logs/**": true,
+		"**/.venv/**": true,
+		"**/*.bak": true,
+		"**/*.pkl": true,
+		"**/*.parquet": true,
+		"**/*.csv": true,
+		"**/node_modules/**": true,
+		"**/__pycache__/**": true,
+		"**/.pytest_cache/**": true,
+	},
+	// Auto Save設定（軽量版）
+	"files.autoSave": "onFocusChange",
+	"remote.autoForwardPortsFallback": 0,
+	//"files.autoSave": "afterDelay",
+	//"files.autoSaveDelay": 2000,
+	//"files.autoSaveWhenNoErrors": true
+}

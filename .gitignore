@@ -8,3 +8,13 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Other files to ignore
+*.log
+*.tmp
+*.bak
+data/
+data/raw/**/*.csv
+data/raw/**/*.parquet
+data/processed/**/*.csv
+data/processed/**/*.parquet
